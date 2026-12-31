@@ -1,0 +1,467 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+     background-color: #022252;
+     color: white;
+     text-align: center;
+     margin: 0;
+    overflow-x: hidden;
+}
+header{
+    background-color: #022252;
+    color: white;
+    padding: 15px 30px;
+}
+.encabezado {
+    margin-top: -30px;
+    display: flex;
+    align-items: center;
+    gap: 200px;
+}
+.buscador input{
+    color: white;
+    background-color: #021b41;
+    border-radius: 20px;
+    border: 2px solid black;
+    padding: 10px 20px;
+    transform: translatey(-8px);
+}
+.buscador input::placeholder{
+    color: white;
+}
+
+.logo-instagram img {
+    margin-top: 2px;
+    margin-right: -800px;
+    width: 25px;
+    height: 25px;
+    transform:scale(1.2);
+    object-fit: contain;
+}
+.logo-carrito img{
+    width: 25px;
+    height: 25px;
+    transform:scale(1.5);
+    object-fit: contain;
+}
+.logo-carrito{
+    margin-left: 20px;
+    position: relative;
+}
+
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.fuerz{
+    color:white;
+    font-size: 40px;
+}
+.arg{
+    color: blue;
+    font-size: 40px;
+}
+.marca img {
+    width: 65px;
+    height: 65px;
+}
+
+nav{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+nav a{
+    color:white;
+    font-size: 20px;
+     text-decoration: none;
+}
+.encabezado a:hover{
+    color: blue;
+}
+
+.blanco{
+    color:white;
+    font-size: 50px;
+}
+.azul{
+    color:blue;
+    font-size: 50px;
+}
+.blanco, .azul {
+    margin: 0;
+    line-height: 1;
+}
+/*-----------------------------------------------------------*/
+.portada {
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+.portada img{
+    margin-top: -30px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 5%;
+    border-top: 2px solid #00bfff;
+    border-bottom: 2px solid #00bfff;
+   
+}
+.texto-portada{
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    text-align: left;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.texto-portada p{
+    margin: 0;
+    line-height: 1;
+    font-size: 20px;
+    margin-left: 20px;
+    text-shadow: 2px 2px 4px black;
+}
+.boton-productos{
+    color: white;
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 25px;
+    margin-top: 5px;
+    font-size: 20px;
+    margin-left: 20px;
+    font-weight: bold;
+    background-color: #022252;
+    border-radius: 20px;
+}
+
+.boton-productos:hover {
+    color: blue;  
+}
+/*-----------------------------------------------------------*/
+.titulo-marcas{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5px;
+    font-size: 30px;
+}
+.titulo-marcas::before, .titulo-marcas::after{
+    content: " ";
+    width: 350px;
+    height: 3px;
+}
+.titulo-marcas::before{
+    background: linear-gradient(to right, transparent, blue);
+}
+.titulo-marcas::after{
+    background: linear-gradient(to left, transparent, blue);
+}
+
+/*-----------------------------------------------------------*/
+
+.contiene-marcas{
+    display: flex;
+    gap: 15px;
+    padding: 0px 30px;
+}
+
+.portadastar{
+    position: relative;
+    width: 50%;
+    height: 300px;
+}
+.portadastar img{
+    width: 100%;
+    height: 100%;
+}
+.texto-star{
+    position: absolute;
+    top: 10%;
+    left: 20%;
+    text-align: center;
+}
+.texto-star h1{
+     margin: 0;
+    line-height: 1;
+    margin-left: 20px;
+    font-size: 60px;
+    font-family: Arial, sans-serif;
+     font-style: italic;   
+}
+.texto-star p{
+    margin-top: 4px;
+    font-size: 20px;
+}
+
+.boton-productosStar{
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    border: 2px solid #00bfff;
+    padding: 8px 25px;
+}
+.boton-productosStar:hover{
+    color:blue;
+}
+.portadaena{
+    position: relative;
+    width: 50%;
+    height: 300px;
+}
+.portadaena img{
+    width: 100%;
+    height: 100%;
+}
+.texto-ena{
+    position: absolute;
+    top: 10%;
+    left: 20%;
+    text-align: center;
+}
+.texto-ena h1{
+     margin: 0;
+    line-height: 1;
+    margin-left: 20px;
+    font-size: 60px;
+    font-family: Arial, sans-serif;
+     font-style: italic;   
+}
+.texto-ena p{
+    margin-top: 4px;
+    font-size: 20px;
+}
+.boton-productosEna{
+    color:white;
+    text-decoration: none;
+    border-radius: 40px;
+    border: 2px solid red;
+    padding: 8px 25px;
+}
+.boton-productosEna:hover{
+    color:red;
+}
+/*--------------------------------------------------*/
+.titulo-destacados{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 25px;
+    font-size: 30px;
+}
+.titulo-destacados::before, .titulo-destacados::after{
+    content: " ";
+    width: 350px;
+    height: 3px;
+}
+.titulo-destacados::before{
+    background: linear-gradient(to right, transparent, blue);
+}
+.titulo-destacados::after{
+    background: linear-gradient(to left, transparent, blue);
+}
+/*----------------------------------------------------*/
+.productos-destacados{
+    display: flex;
+    gap: 20px;  
+    padding: 0px 30px; 
+}
+.producto{
+    position: relative;
+    display: flex;
+    text-align: left;
+    align-items: center;
+    flex-direction: column;  
+    width: 100%; 
+    border-radius: 20px;
+    border: 4px solid #255e97;
+    background: linear-gradient(145deg, #1d4263, #102940);
+}
+.producto img{
+    width: 400px;
+    margin-top: 20px; 
+}
+
+
+.marca-nutrition{
+    color: #00bfff;
+    font-size: 18px;
+    margin-top: 10px;
+}
+.texto-destacados {
+    width: 100%;
+    text-align: left;
+    margin-left: 70px;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.marca-ena{
+    color: red;
+    font-size: 18px;
+    margin-top: 10px;
+  
+}
+.texto-destacados h4{
+    font-size: 25px;
+    font-weight: 700;
+    margin-top: -20px;
+}
+.texto-destacados p{
+    font-size: 20px;
+    margin-top: -25px;
+}
+.texto-destacados h5{
+    font-size: 25px;
+    font-weight: 700;
+    margin-top: -10px;
+    margin-left: -7px;
+}
+.agregar-carrito {
+    transform: translateX(20px);
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #0077ff, #00bfff);
+    border-radius: 10px;
+    border: 4px;
+    padding: 10px 100px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 10px #00bfff50;
+    transition: 0.3s;
+}
+#contador-carrito{
+    position: absolute;
+    color: black;
+    border-radius: 50px;
+    background-color: #00bfff;
+    padding: 0px 5px;
+    top:-8px;
+    left: 20px;
+}
+.agregar-carrito:hover{
+  background: #0055cc;
+  transform: translateX(20px) scale(0.95);
+}
+/*---------------------------------------------*/
+footer{
+    margin-top: 30px;
+    border-top: 2px solid #00bfff;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+.beneficios{
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #102940;
+    border-bottom: 2px solid #0a1825;
+ }
+ .beneficio img{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+ }
+.beneficios p{
+    transform: translateY(-20px);
+    font-size: 20px;
+    font-weight: 500;
+}
+.redes {
+        border-left: 2px solid #7dd3fc;
+        border-right:2px solid #7dd3fc;
+        padding: 0px 60px;
+         align-self: center;
+         height: 90px;
+         margin-top: -15px;
+          margin-left: -290px;
+
+        
+}
+.final-pagina{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.redes p{
+    
+    font-size: 20px;
+}
+
+footer .marca {
+    transform: translateX(-160px);
+   
+}
+footer .fuerz{
+    font-size: 70px;
+}
+footer .arg{
+    font-size: 70px;
+}
+footer .marca img{
+    width: 120px ;
+    height: 120px;
+}
+footer .logo-instagram img{
+    margin: 0px;
+    margin-left: -80px;
+    margin-top: -10px;
+}
+.logo-tiktok img{
+    margin: 0px;
+    margin-left: 40px;
+    width: 25px;
+    height: 25px;
+    transform: translateY(-30px) scale(1.2);
+}
+.contactanos{
+    color: white;
+    display: flex;
+    text-decoration: none;
+    margin:0px;
+    font-size: 20px;
+    flex-direction: column;
+     margin-top: -15px;
+}
+.boton-contacto{
+     margin-top: -15px;
+    color: white;
+    font-weight: 900;
+    text-decoration: none;
+    border-radius: 50px;
+    padding: 5px 10px 10px;
+    border: 3px solid #7dd3fc;
+}
+.boton-contacto:hover{
+    color: blue;
+}
+
+.copyright {
+    border-top:2px solid #0a1825;
+    position: relative;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.copyright::before,
+.copyright::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 25px;
+    height: 100%;
+    background-color: #00bfff;
+    transform: skewX(-40deg);
+    box-shadow: 40px 0 #00bfff;
+}
+
+.copyright::before {
+    left: 20px;
+}
+.copyright::after {
+    right: 65px;
+}
